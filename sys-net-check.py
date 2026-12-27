@@ -27,7 +27,7 @@ def ag_bilgisi():
     print(f"Yerel IP Adresi : {yerel_ip}")
 
     try:
-        dis_ip = urllib.request.urlopen("https://ipify.org", timeout=3).read().decode("utf8").strip()
+        dis_ip = urllib.request.urlopen("https://api.ipify.org", timeout=3).read().decode("utf8").strip()
     except Exception:
         dis_ip = "Alınamadı"
     print(f"Dış (Public) IP : {dis_ip}")
