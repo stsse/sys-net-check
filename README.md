@@ -12,7 +12,7 @@ Windows ve Linux ortamlarında ek kütüphane gerektirmeden çalışan; temel si
 Harici paket kurulumu gerekmez, standart Python 3 kütüphaneleri ile çalışır:
 
 ```bash
-git clone https://github.com
-cd sys-net-check
+git clone https://github.com/stsse/-sys-net-check.git
+cd -- -sys-net-check
 python sys-net-check.py
 ```
